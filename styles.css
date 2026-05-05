@@ -1,0 +1,129 @@
+body{
+    margin: 0;
+}
+
+#hero-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: url("images/midrand-background.jpg");
+    background-size: cover;
+    height: 100vh;
+    text-align: center;
+}
+
+.title{
+    background: #EFBDEB;
+    color: black;
+    text-shadow: 1px 1px 3px black;
+    padding: 10px 20px;
+    border-radius:  20px;
+    margin: 350px auto 50px auto;
+    font-weight: 44px;
+    font-size: 80px;
+}
+
+.description{
+    background: #B68CB8;
+    color: white;
+    text-shadow: 0px 0px 3px white;
+    padding: 10px 20px;
+    width: 800px;
+    border-radius:  20px;
+    margin-top: 0;
+    font-size: 35px;
+    font-weight: medium;
+}
+
+#activity-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #6461A0;
+}
+
+.activity-title{
+    display: blobk;
+    align-items: center;
+    margin-top: 80px;
+    font-size: 25px;
+    color: #fff;
+}
+
+.visual-acts{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.activity{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 265px;
+    text-align: center;
+    margin: 100px;
+
+}
+
+.img-act{
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+}
+
+h4{
+    font-size: 24px;
+    color: #fff;
+    margin-bottom: 10;
+}
+
+.activity p{
+    margin-top: 0;
+    font-size: 20px;
+    color: #fff;
+}
+
+#your-guide{
+    width: 800px;
+    background: #0A81D1;
+    margin: 100px auto;
+    padding: 40px;
+    border-bottom: 12px solid #314CB6;
+    border-radius: 50px;
+}
+
+.guide-img{
+    width: 400px;
+    height: 400px;
+    border-radius: 50px;
+}
+
+.guide-container{
+    display: flex;
+}
+
+.guide-info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    padding: 20px;
+    text-align: center;
+}
+
+.guide-info h1{
+    font-size: 50px;
+    color: white;
+}
+
+.guide-info p{
+    font-size: 23px;
+    color: white;
+}
+
+.guide-info h3{
+    font-size: 25px;
+    color: white;
+}
